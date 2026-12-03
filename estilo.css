@@ -1,0 +1,44 @@
+@font-face {
+  font-family: "Montserrat Black";
+  src: url("Montserrat-Black.ttf") format("truetype");
+  font-display: swap;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #111418;
+  color: #ffffff;
+  font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+main {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 48px 20px 64px;
+}
+
+h1, h2 { font-family: "Montserrat Black", system-ui, sans-serif; line-height: 1.2; }
+h1 { font-size: 2.4rem; margin: 16px 0 8px; }
+h2 { font-size: 1.25rem; margin: 36px 0 8px; color: #22E07A; }
+
+a { color: #22E07A; overflow-wrap: anywhere; }
+
+.logo { width: 120px; height: 120px; border-radius: 50%; display: block; }
+.frase { font-size: 1.2rem; color: #d7dde3; }
+.destaque { color: #22E07A; }
+
+.links { list-style: none; padding: 0; margin: 28px 0; display: grid; gap: 12px; }
+.links a {
+  display: block;
+  padding: 14px 18px;
+  border: 2px solid #22E07A;
+  border-radius: 12px;
+  text-decoration: none;
+  font-weight: 700;
+}
+.links a:hover, .links a:focus-visible { background: #22E07A; color: #111418; }
+
+footer { margin-top: 48px; font-size: 0.9rem; color: #9aa4ae; }
+code { overflow-wrap: anywhere; }
